@@ -1,0 +1,1 @@
+export default function NotFound() { return (<div className="grid min-h-dvh place-items-center text-center"><div><p className="mono mb-4">404</p><h1 className="display text-6xl">Not found</h1><a href="/" className="btn btn-accent mt-8">Lynx →</a></div></div>); }
